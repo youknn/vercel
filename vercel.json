@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/sub/:sub_token",
+      "destination": "/api/sub/[sub_token]"
+    }
+  ]
+}
